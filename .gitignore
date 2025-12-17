@@ -1,0 +1,11 @@
+
+*
+
+!MediaRS.py
+
+!.gitignore
+
+.venv/
+__pycache__/
+.vscode/
+data/
